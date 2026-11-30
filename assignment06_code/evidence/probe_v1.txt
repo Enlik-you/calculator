@@ -1,0 +1,7 @@
+F1 EV3 reg #1                      {"ok":true,"message":"Registered Ann Lee for Career Talk with Alumni. Seats left: 0"}
+F1 EV3 reg #2 (should be full)     {"ok":true,"message":"Registered Bob Kim for Career Talk with Alumni. Seats left: -1"}
+F2 unknown event THROWS            "Cannot read properties of undefined (reading 'capacity')"
+F3 name "   "                      {"ok":true,"message":"Registered     for Intro to Robotics Workshop. Seats left: 2"}
+F4 corrupt storage THROWS          "Expected property name or '}' in JSON at position 1 (line 1 column 2)"
+F5 XSS name accepted               {"ok":true,"message":"Registered <img src=x onerror=alert(1)> for Intro to Robotics Workshop. Seats left: 2"}
+F8 1M-char id ms                   1

@@ -1,0 +1,12 @@
+[
+ {"id":"TC01","type":"Normal","pre":[],"input":{"name":"Aida Seitova","studentId":"S100001","eventId":"EV1"},"expect":{"code":"OK","message":"Registered Aida Seitova for Intro to Robotics Workshop. Seats left: 2."}},
+ {"id":"TC02","type":"Boundary (name = 2 chars)","pre":[],"input":{"name":"Li","studentId":"S100002","eventId":"EV1"},"expect":{"code":"OK"}},
+ {"id":"TC03","type":"Boundary (name = 50 chars)","pre":[],"input":{"name":"Abcdefghijklmnopqrstuvwxy Abcdefghijklmnopqrstuvwx","studentId":"S100003","eventId":"EV1"},"expect":{"code":"OK"}},
+ {"id":"TC04","type":"Boundary/invalid (name = 51 chars)","pre":[],"input":{"name":"Abcdefghijklmnopqrstuvwxy Abcdefghijklmnopqrstuvwxy","studentId":"S100004","eventId":"EV1"},"expect":{"code":"INVALID_NAME"}},
+ {"id":"TC05","type":"Invalid input (ID has 5 digits)","pre":[],"input":{"name":"Timur Ospanov","studentId":"S12345","eventId":"EV1"},"expect":{"code":"INVALID_ID"}},
+ {"id":"TC06","type":"Normalization (lowercase id + spaces)","pre":[],"input":{"name":"  Dana   Abenova ","studentId":" s100006 ","eventId":"EV2"},"expect":{"code":"OK","message":"Registered Dana Abenova for Chess Club Meetup. Seats left: 1."}},
+ {"id":"TC07","type":"Invalid input (whitespace-only name)","pre":[],"input":{"name":"   ","studentId":"S100007","eventId":"EV1"},"expect":{"code":"INVALID_NAME"}},
+ {"id":"TC08","type":"Repeated operation (same student twice)","pre":[{"name":"Aida Seitova","studentId":"S100001","eventId":"EV2"}],"input":{"name":"Aida Seitova","studentId":"S100001","eventId":"EV2"},"expect":{"code":"DUPLICATE"}},
+ {"id":"TC09","type":"Capacity / error feedback (EV3 full)","pre":[{"name":"Arman Kim","studentId":"S100010","eventId":"EV3"}],"input":{"name":"Bota Nurlan","studentId":"S100011","eventId":"EV3"},"expect":{"code":"EVENT_FULL"}},
+ {"id":"TC10","type":"Security (HTML/script in name)","pre":[],"input":{"name":"<img src=x onerror=alert(1)>","studentId":"S100012","eventId":"EV1"},"expect":{"code":"INVALID_NAME"}}
+]

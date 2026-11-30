@@ -1,0 +1,15 @@
+DAST XSS v1: alert fired=True; img injected=1; msg='Registered  for Intro to Robotics Workshop. Seats left: 2'
+DAST XSS final: alert fired=False; img injected=0; msg="Name must be 2-50 letters; spaces, - and ' are allowed."
+TC01 | Registered Aida Seitova for Intro to Robotics Workshop. Seats left: 2. | PASS
+TC02 | Registered Li for Intro to Robotics Workshop. Seats left: 2. | PASS
+TC03 | Registered Abcdefghijklmnopqrstuvwxy Abcdefghijklmnopqrstuvwx for Intro to Robotics Workshop. Seats left: 2. | PASS
+TC04 | Name must be 2-50 letters; spaces, - and ' are allowed. | PASS
+TC05 | Student ID must be S followed by 6 digits (e.g. S123456). | PASS
+TC06 | Registered Dana Abenova for Chess Club Meetup. Seats left: 1. | PASS
+TC07 | Name must be 2-50 letters; spaces, - and ' are allowed. | PASS
+TC08 | This student is already registered for this event. | PASS
+TC09 | Event is full. No seats left. | PASS
+TC10 | Name must be 2-50 letters; spaces, - and ' are allowed. | PASS
+page errors: []
+corrupt storage msg: Saved data was unreadable and has been reset. | errors: []
+file:// options: 3

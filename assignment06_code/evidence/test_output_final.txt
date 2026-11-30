@@ -1,0 +1,106 @@
+TAP version 13
+# Subtest: TC01 Normal
+ok 1 - TC01 Normal
+  ---
+  duration_ms: 1.28503
+  type: 'test'
+  ...
+# Subtest: TC02 Boundary (name = 2 chars)
+ok 2 - TC02 Boundary (name = 2 chars)
+  ---
+  duration_ms: 0.347401
+  type: 'test'
+  ...
+# Subtest: TC03 Boundary (name = 50 chars)
+ok 3 - TC03 Boundary (name = 50 chars)
+  ---
+  duration_ms: 0.080167
+  type: 'test'
+  ...
+# Subtest: TC04 Boundary/invalid (name = 51 chars)
+ok 4 - TC04 Boundary/invalid (name = 51 chars)
+  ---
+  duration_ms: 0.140683
+  type: 'test'
+  ...
+# Subtest: TC05 Invalid input (ID has 5 digits)
+ok 5 - TC05 Invalid input (ID has 5 digits)
+  ---
+  duration_ms: 0.148362
+  type: 'test'
+  ...
+# Subtest: TC06 Normalization (lowercase id + spaces)
+ok 6 - TC06 Normalization (lowercase id + spaces)
+  ---
+  duration_ms: 0.122691
+  type: 'test'
+  ...
+# Subtest: TC07 Invalid input (whitespace-only name)
+ok 7 - TC07 Invalid input (whitespace-only name)
+  ---
+  duration_ms: 0.106007
+  type: 'test'
+  ...
+# Subtest: TC08 Repeated operation (same student twice)
+ok 8 - TC08 Repeated operation (same student twice)
+  ---
+  duration_ms: 0.13682
+  type: 'test'
+  ...
+# Subtest: TC09 Capacity / error feedback (EV3 full)
+ok 9 - TC09 Capacity / error feedback (EV3 full)
+  ---
+  duration_ms: 0.219697
+  type: 'test'
+  ...
+# Subtest: TC10 Security (HTML/script in name)
+ok 10 - TC10 Security (HTML/script in name)
+  ---
+  duration_ms: 0.215456
+  type: 'test'
+  ...
+# Subtest: X1 unknown event is rejected without crashing
+ok 11 - X1 unknown event is rejected without crashing
+  ---
+  duration_ms: 0.183566
+  type: 'test'
+  ...
+# Subtest: X2 corrupted saved data does not crash and is reported
+ok 12 - X2 corrupted saved data does not crash and is reported
+  ---
+  duration_ms: 1.056971
+  type: 'test'
+  ...
+# Subtest: X3 tampered saved records are filtered out
+ok 13 - X3 tampered saved records are filtered out
+  ---
+  duration_ms: 0.125353
+  type: 'test'
+  ...
+# Subtest: X4 capacity is exact: EV2 accepts 2, rejects 3rd
+ok 14 - X4 capacity is exact: EV2 accepts 2, rejects 3rd
+  ---
+  duration_ms: 0.093378
+  type: 'test'
+  ...
+# Subtest: X5 duplicate check is case-insensitive for student ID
+ok 15 - X5 duplicate check is case-insensitive for student ID
+  ---
+  duration_ms: 0.05594
+  type: 'test'
+  ...
+# Subtest: X6 missing input object does not crash
+ok 16 - X6 missing input object does not crash
+  ---
+  duration_ms: 0.045355
+  type: 'test'
+  ...
+1..16
+# tests 16
+# suites 0
+# pass 16
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 68.533113

@@ -1,0 +1,11 @@
+TC01 FAIL Registered Aida Seitova for Intro to Robotics Workshop. Seats left: 2
+TC02 PASS Registered Li for Intro to Robotics Workshop. Seats left: 2
+TC03 PASS Registered Abcdefghijklmnopqrstuvwxy Abcdefghijklmnopqrstuvwx for Intro to Robotics Workshop. Seats left: 2
+TC04 PASS Name must be 2-50 characters.
+TC05 PASS Student ID must look like S123456.
+TC06 FAIL Student ID must look like S123456.
+TC07 FAIL Registered     for Intro to Robotics Workshop. Seats left: 2
+TC08 PASS Already registered.
+TC09 FAIL Registered Bota Nurlan for Career Talk with Alumni. Seats left: -1
+TC10 FAIL Registered <img src=x onerror=alert(1)> for Intro to Robotics Workshop. Seats left: 2
+v1 passed 5 / 10
